@@ -1,0 +1,6 @@
+{
+  "name": "ROOTED — Your Hair-Care Continuity Companion",
+  "description": "Plan your hair-care spending, track your self-defined routine, record personal observations, and estimate replenishment dates.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
